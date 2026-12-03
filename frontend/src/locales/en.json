@@ -1,0 +1,74 @@
+{
+  "app_name": "CyberGuard Citizen AI",
+  "app_tagline": "Protecting Citizens from Phishing Links, Scam Messages, and Malicious QR Codes",
+  "helpline_badge": "National Cybercrime Helpline: 1930",
+  "call_helpline": "Dial 1930",
+  "portal_link": "cybercrime.gov.in",
+  "golden_hour_notice": "Golden Hour Alert: Report financial fraud within 1-2 hours to freeze stolen funds before withdrawal.",
+
+  "nav_scan": "Security Scanners",
+  "nav_awareness": "Scam Awareness Hub",
+  "nav_quiz": "Cyber Safety Quiz",
+  "nav_reports": "Community Reports",
+  "nav_history": "Scan History",
+  "nav_admin": "Admin Portal",
+
+  "tab_url": "Scan Website Link",
+  "tab_qr": "Scan QR Code (Quishing)",
+  "tab_sms": "Analyze SMS / Message",
+
+  "url_placeholder": "Paste website URL here (e.g., http://sbi-kyc-verify.xyz or amazon-gift.buzz)",
+  "url_tip": "Checks domain age, typosquatting brand spoofs, entropy, and threat intelligence blocklists.",
+  "btn_scan_url": "Verify URL Safety",
+
+  "qr_title": "Safe QR Scanner (Anti-Quishing)",
+  "qr_tip": "We decode the QR code safely without opening it, protecting you against hidden malicious links & UPI collect frauds.",
+  "qr_scan_camera": "Scan Using Camera",
+  "qr_stop_camera": "Stop Camera",
+  "qr_upload_image": "Or Upload QR Code Image",
+  "qr_manual_input": "Or paste decoded QR content manually:",
+  "btn_scan_qr": "Analyze QR Payload",
+
+  "sms_placeholder": "Paste suspicious SMS, WhatsApp message, or email here...\nExample: 'Dear customer, your electricity will be disconnected tonight at 9:30 PM. Call 9876543210 immediately.'",
+  "sms_tip": "NLP model analyzes urgency, fake KYC, prize claims, and credential harvesting.",
+  "btn_scan_sms": "Analyze Message with NLP",
+
+  "verdict_safe": "SAFE",
+  "verdict_suspicious": "SUSPICIOUS",
+  "verdict_dangerous": "DANGEROUS",
+
+  "risk_score": "Fraud Risk Score",
+  "detected_signals": "Detected Warning Signals",
+  "recommendations": "Safety Recommendations for Citizens",
+  "voice_listen": "Listen (Read Aloud)",
+  "btn_report_scam": "Report This Scam",
+  "btn_share_warning": "Share Warning via WhatsApp",
+
+  "reasons": {
+    "KNOWN_PHISHING_DOMAIN": "Domain is flagged on verified cyber threat blocklists.",
+    "LOOKALIKE_BRAND": "Spoofs a popular bank/brand name using an unauthorized fake domain.",
+    "IP_HOSTED": "URL points directly to an IP address instead of an authenticated domain name.",
+    "SHORTENED_URL": "Hidden behind a shortener (frequently abused in phishing SMS).",
+    "SUSPICIOUS_TLD": "Uses a disposable top-level domain frequently associated with cyber fraud.",
+    "SENSITIVE_KEYWORDS": "Contains deceptive keywords like 'verify', 'kyc', 'login', or 'reward'.",
+    "EXCESSIVE_SUBDOMAINS": "Unusually deep subdomain hierarchy designed to confuse users.",
+    "HIGH_ENTROPY": "Domain name shows algorithmic randomness typical of bot-generated domains.",
+    "MISSING_HTTPS": "Unencrypted connection; legitimate banking portals enforce HTTPS.",
+    "NO_OBVIOUS_INDICATORS": "No recognized phishing patterns or anomalies detected.",
+
+    "ASKS_OTP": "Asks for secret OTP, PIN, or password. Real banks NEVER ask for your OTP.",
+    "URGENT_THREAT": "Uses artificial urgency and fear tactics ('account blocked / power cut') to panic you.",
+    "ELECTRICITY_BILL_SCAM": "Matches known electricity bill fraud (claims power disconnection unless a private number is called).",
+    "LOTTERY_FRAUD": "Claims unexpected lottery or prize winnings (KBC / lucky draw scam).",
+    "JOB_TASK_SCAM": "Promotes unrealistic work-from-home or Telegram video rating tasks (task fraud).",
+    "FAKE_KYC_REQUEST": "Demands immediate KYC or PAN card linking to unfreeze services.",
+    "DIGITAL_ARREST_EXTORTION": "Threatens arrest by CBI/Police (Supreme Court confirms 'Digital Arrest' is 100% fake).",
+    "CONTAINS_SUSPICIOUS_LINK": "Contains unverified external redirect links.",
+    "NO_SCAM_PATTERNS": "No common scam urgency, OTP requests, or lottery patterns detected.",
+
+    "UPI_PAYMENT_WARNING": "This QR is a PAYMENT REQUEST. Remember: You NEVER enter UPI PIN to RECEIVE money!",
+    "KNOWN_FRAUDULENT_UPI": "This UPI ID is flagged as a reported scammer account.",
+    "DECEPTIVE_UPI_COLLECT": "Claims to be a 'Refund/Cashback' but will actually DEDUCT money from your account."
+  }
+}
+

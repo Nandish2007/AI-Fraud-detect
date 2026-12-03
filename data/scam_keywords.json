@@ -1,0 +1,22 @@
+{
+  "urgent_keywords": [
+    "urgent", "immediately", "within 24 hours", "blocked", "suspended", "deactivated",
+    "expire", "penalty", "action required", "legal notice", "arrest warrant", "cbi inquiry",
+    "turant", "24 ghante", "band ho jayega", "ruk jayega", "shighra"
+  ],
+  "financial_scam_keywords": [
+    "lottery", "kbc", "won", "winner", "prize", "jackpot", "cashback", "reward points",
+    "free recharge", "part-time job", "daily 5000", "task bonus", "crypto double",
+    "inaam", "paise jeete", "inaami rashi", "ghar baithe kamaye"
+  ],
+  "kyc_bank_keywords": [
+    "kyc", "pan card", "aadhaar", "update kyc", "link aadhaar", "netbanking", "debit card",
+    "credit limit", "bank account", "electricity bill", "ebill cut", "power disconnected",
+    "bijli bill", "bijli connection kat jayega", "khata band"
+  ],
+  "credential_harvesting_keywords": [
+    "otp", "pin", "cvv", "password", "mpin", "upi pin", "share code", "verification code",
+    "card number", "expiry date", "sajha kare", "bheje"
+  ]
+}
+
